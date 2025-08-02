@@ -1,0 +1,7 @@
+{
+  "Name": "RetailSalesETLJob",
+  "Role": "AWSGlueServiceRole",
+  "ScriptLocation": "s3://retail-scripts/scripts/spark_etl.py",
+  "Type": "pythonshell",
+  "GlueVersion": "2.0"
+}
